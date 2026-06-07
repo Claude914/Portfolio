@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Claude NLOGA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Urben.</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="section-title">Contactez <span>moi</span></h2>
+            <p class="section-subtitle">Vous avez un projet en tête, besoin d'une consultation technique ou simplement envie de dire bonjour ? Envoyez-moi un message.</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3 style="font-size: 2rem; margin-bottom: 20px;">Construisons quelque chose de formidable.</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 40px;">Je suis actuellement disponible pour des projets freelance, des consultations techniques et l'exploration d'opportunités à plein temps passionnantes. Laissez vos coordonnées ci-dessous et je vous répondrai rapidement.</p>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong style="color: var(--text-light);">Email</strong><br>
+                            <span style="color: var(--text-gray);">hello@example.com</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <strong style="color: var(--text-light);">Localisation</strong><br>
+                            <span style="color: var(--text-gray);">Douala, Cameroun</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <strong style="display: block; margin-bottom: 15px;">Suivez-moi :</strong>
+                        <div class="social-links">
+                            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message envoyé avec succès !');">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre adresse email" required>
+                    <input type="text" placeholder="Sujet du projet (optionnel)">
+                    <textarea placeholder="Parlez-moi de votre projet ou de votre demande..." required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: max-content;">Envoyer le message <i class="fas fa-paper-plane" style="margin-left: 8px;"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Urben.</a>
+                <p>Création de logiciels haute performance, des backends complexes aux interfaces utilisateurs élégantes.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Réseaux</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Claude NLOGA. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
